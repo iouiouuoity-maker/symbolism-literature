@@ -1,0 +1,462 @@
+<!DOCTYPE html>
+<html lang="kk">
+
+<head>
+
+<meta charset="UTF-8">
+<title>Әдебиеттегі символдар</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+font-family:Poppins;
+background:#0f172a;
+color:white;
+}
+
+header{
+height:100vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+background:linear-gradient(120deg,#1e293b,#020617);
+}
+
+header h1{
+font-size:70px;
+margin-bottom:20px;
+}
+
+header p{
+font-size:20px;
+max-width:700px;
+opacity:0.8;
+}
+
+.hero-btn{
+margin-top:30px;
+padding:15px 35px;
+border:none;
+border-radius:8px;
+background:#3b82f6;
+color:white;
+font-size:18px;
+cursor:pointer;
+transition:0.3s;
+}
+
+.hero-btn:hover{
+transform:scale(1.05);
+background:#2563eb;
+}
+
+nav{
+display:flex;
+justify-content:center;
+gap:40px;
+padding:20px;
+background:#020617;
+position:sticky;
+top:0;
+}
+
+nav a{
+text-decoration:none;
+color:white;
+font-size:18px;
+}
+
+section{
+padding:100px 10%;
+}
+
+h2{
+text-align:center;
+margin-bottom:60px;
+font-size:40px;
+}
+
+.cards{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:40px;
+}
+
+.card{
+background:#1e293b;
+border-radius:12px;
+padding:25px;
+text-align:center;
+transition:0.3s;
+}
+
+.card:hover{
+transform:translateY(-10px);
+}
+
+.card img{
+width:100%;
+height:260px;
+object-fit:cover;
+border-radius:10px;
+margin-bottom:15px;
+}
+
+table{
+width:100%;
+border-collapse:collapse;
+background:#1e293b;
+}
+
+th,td{
+padding:18px;
+text-align:center;
+border-bottom:1px solid #334155;
+}
+
+.quiz{
+max-width:600px;
+margin:auto;
+background:#1e293b;
+padding:40px;
+border-radius:12px;
+text-align:center;
+}
+
+button{
+padding:12px 25px;
+margin:10px;
+border:none;
+border-radius:6px;
+background:#3b82f6;
+color:white;
+font-size:16px;
+cursor:pointer;
+}
+
+button:hover{
+background:#2563eb;
+}
+
+footer{
+text-align:center;
+padding:50px;
+background:#020617;
+opacity:0.7;
+}
+
+</style>
+
+</head>
+
+<body>
+
+
+<header>
+
+<h1>Әдебиеттегі символдар</h1>
+
+<p>
+Ә.Кекілбаевтың «Шыңырау» және  
+Э.Хемингуэйдің «Шал мен теңіз» шығармаларындағы  
+символдар мен жалғыздық мотивін салыстырмалы зерттеу
+</p>
+
+<button class="hero-btn" onclick="scrollToSection()">Зерттеуді көру</button>
+
+</header>
+
+
+<nav>
+
+<a href="#about">Жоба</a>
+<a href="#characters">Кейіпкерлер</a>
+<a href="#symbols">Символдар</a>
+<a href="#comparison">Салыстыру</a>
+<a href="#quiz">Тест</a>
+
+</nav>
+
+
+<section id="about">
+
+<h2>Жоба туралы</h2>
+
+<p style="max-width:800px;margin:auto;text-align:center;font-size:18px;line-height:1.7;">
+Бұл сайт Ә.Кекілбаевтың «Шыңырау» повесі мен Э.Хемингуэйдің
+«Шал мен теңіз» шығармаларындағы символдар мен жалғыздық мотивін
+зерттеу мақсатында жасалған. Сайтта шығармалардағы негізгі
+кейіпкерлер, символдардың мағынасы және олардың философиялық
+мазмұны көрсетіледі.
+</p>
+
+</section>
+
+
+
+<section id="characters">
+
+<h2>Негізгі кейіпкерлер</h2>
+
+<div class="cards">
+
+<div class="card">
+
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTa5BDOCbUQbySbyEEcWWdT1OM8opH1wR3deg&s">
+
+<h3>Еңсеп</h3>
+
+<p>
+«Шыңырау» повесінің басты кейіпкері.
+Еңбек арқылы өмірдің мәнін табуға ұмтылатын тұлға.
+</p>
+
+</div>
+
+
+<div class="card">
+
+<img src="https://massaget.kz/userdata/uploads/u58177/1469083074_l.jpg">
+
+<h3>Сантьяго</h3>
+
+<p>
+«Шал мен теңіз» шығармасының кейіпкері.
+Теңізде жалғыз күресетін табанды адам.
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+
+
+<section id="symbols">
+
+<h2>Шығармалардағы символдар</h2>
+
+<div class="cards">
+
+<div class="card">
+
+<img src="https://api.ust.kz/storage/files/materials/docx/image/2018/august/d10/1533873239_html_cb2e440dc9c7238e.png">
+
+<h3>Шыңырау</h3>
+
+<p>
+Адам тағдыры мен рухани тереңдігін білдіретін символ.
+</p>
+
+</div>
+
+
+<div class="card">
+
+<img src="https://massaget.kz/userdata/uploads/u58177/1469083224_l.jpg">
+
+<h3>Теңіз</h3>
+
+<p>
+Өмір кеңістігін және адамның өмір жолын білдіреді.
+</p>
+
+</div>
+
+
+<div class="card">
+
+<img src="https://bilim-all.kz/uploads/images/2018/08/13/400x276/4b8dae29ef6389dfbbbf9d804acef175.jpg">
+
+<h3>Үлкен балық</h3>
+
+<p>
+Адамның мақсаты мен өмірлік күресін білдіретін бейне.
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+
+
+<section id="comparison">
+
+<h2>Кейіпкерлерді салыстыру</h2>
+
+<table>
+
+<tr>
+<th>Еңсеп</th>
+<th>Сантьяго</th>
+</tr>
+
+<tr>
+<td>Құдық қазушы</td>
+<td>Балықшы</td>
+</tr>
+
+<tr>
+<td>Еңбек арқылы жалғыздық</td>
+<td>Теңіздегі жалғыздық</td>
+</tr>
+
+<tr>
+<td>Табандылық</td>
+<td>Төзімділік</td>
+</tr>
+
+<tr>
+<td>Мақсатқа ұмтылу</td>
+<td>Өмірмен күрес</td>
+</tr>
+
+</table>
+
+</section>
+
+
+
+<section id="quiz">
+
+<h2>Тест</h2>
+
+<div class="quiz">
+
+<p id="question"></p>
+
+<div id="answers"></div>
+
+<p id="result"></p>
+
+<button id="nextBtn" onclick="nextQuestion()" style="display:none;">Келесі</button>
+
+</div>
+
+</section>
+
+
+
+<footer>
+
+Ғылыми жоба сайты
+
+</footer>
+
+
+
+<script>
+
+function scrollToSection(){
+
+document.getElementById("about").scrollIntoView({
+behavior:"smooth"
+});
+
+}
+
+
+const quiz=[
+
+{
+question:"«Шыңырау» символы нені білдіреді?",
+answers:["Тағдыр","Жол","Табиғат"],
+correct:0
+},
+
+{
+question:"Теңіз символы нені білдіреді?",
+answers:["Өмір кеңістігі","Қала","Үй"],
+correct:0
+},
+
+{
+question:"Үлкен балық нені білдіреді?",
+answers:["Мақсат","Демалыс","Кездейсоқтық"],
+correct:0
+}
+
+];
+
+let current=0;
+let score=0;
+
+function loadQuestion(){
+
+document.getElementById("result").innerHTML="";
+document.getElementById("nextBtn").style.display="none";
+
+let q=quiz[current];
+
+document.getElementById("question").innerText=q.question;
+
+let html="";
+
+q.answers.forEach((a,i)=>{
+
+html+=`<button onclick="check(${i})">${a}</button>`
+
+});
+
+document.getElementById("answers").innerHTML=html;
+
+}
+
+function check(answer){
+
+let q=quiz[current];
+
+if(answer===q.correct){
+
+document.getElementById("result").innerHTML="Дұрыс";
+score++;
+
+}else{
+
+document.getElementById("result").innerHTML="Қате";
+
+}
+
+document.getElementById("nextBtn").style.display="inline-block";
+
+}
+
+function nextQuestion(){
+
+current++;
+
+if(current<quiz.length){
+
+loadQuestion();
+
+}else{
+
+document.getElementById("question").innerHTML="Тест аяқталды";
+document.getElementById("answers").innerHTML="";
+document.getElementById("result").innerHTML="Нәтиже: "+score+" / "+quiz.length;
+
+document.getElementById("nextBtn").style.display="none";
+
+}
+
+}
+
+loadQuestion();
+
+</script>
+
+</body>
+</html>
